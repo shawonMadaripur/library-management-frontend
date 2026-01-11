@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management - Purchase Info</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <!-- navbar -->
+
+    <div class="navbar navbar-expand-sm bg-dark navbar-dark fixed-top">
+        <div class="container-fluid">
+            <a href="#" class="navbar-brand">Library Management</a>
+            <form class="d-flex" role="search">
+                <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"
+                    id="roll_search" />
+                <button class="btn btn-outline-success" type="submit" onclick="studentAllPurchaseSearch(event)">Search</button>
+            </form>
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a href="home.html" class="nav-link text-white fw-bold">Home</a>
+                </li>
+            </ul>
+        </div>
+
+    </div>
+
+
+    <!-- hireing book information -->
+
+    <div class="container d-flex gap-3 flex-wrap justify-content-center" id="total_hireing_book">
+
+    </div>
+
+
+
+
+    <!-- footer -->
+
+    <footer class="bg-dark text-white p-3 fixed-bottom d-flex align-items-center justify-content-between">
+        <div >
+            <p class="p-0 m-0">Name : saiful islam shawon</p>
+            <p class="p-0 m-0">Roll : 123</p>
+            <p class="p-0 m-0">Session : 2020 - 2021</p>
+        </div>
+        <div>
+            <button type="button" class="btn btn-success me-5" data-bs-toggle="offcanvas" data-bs-target="#demo">Want to
+                hire new Book</button>
+        </div>
+    </footer>
+
+
+    <!-- offcanvas -->
+
+    <div class="offcanvas offcanvas-start" id="demo">
+        <div class="offcanvas-header">
+            <h1 class="offcanvas-title book-hire">Book hireing information</h1>
+            <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body">
+            <form>
+                <div class="mb-3 mt-3">
+                    <label for="book_name" class="form-label">Book Name:</label>
+                    <input type="text" class="form-control" id="book_name" placeholder="Enter book name" name="book_name">
+                </div>
+                <div class="mb-3">
+                    <label for="student_roll" class="form-label">Student Roll:</label>
+                    <input type="number" class="form-control" id="student_roll" placeholder="Enter student roll" name="student_roll">
+                </div>
+                <div class="mb-3">
+                    <label for="pickup_date" class="form-label">Pickup Date:</label>
+                    <input type="date" class="form-control" id="pickup_date" name="pickup_date">
+                </div>
+                <div class="mb-3">
+                    <label for="delivery_date" class="form-label">Delivery Date:</label>
+                    <input type="date" class="form-control" id="delivery_date" name="delivery_date">
+                </div>
+                <button type="submit" class="btn btn-primary" onclick="purchaseBook(event)">Submit</button>
+            </form>
+        </div>
+    </div>
+
+
+
+    <!-- Latest compiled JavaScript -->
+     <script src="purchase.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

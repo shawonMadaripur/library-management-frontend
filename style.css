@@ -1,0 +1,84 @@
+body{
+    padding-top: 73px;
+}
+
+.nav-item:hover {
+    background-color: #000000;
+    font-size: 30px;
+}
+
+.nav-item{
+    font-size: 25px;
+    transition: all 0.3s ease;
+}
+.navbar-brand{
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.nav-item:active {
+    background-color: #0048e4;
+}
+
+.carousel-item img {
+    height: 500px;
+    object-fit: cover;
+}
+
+
+/* book search */  
+.book-search {
+    width: 500px;
+    padding: 15px;
+    margin: 0;           
+    border: 1px solid #02963f;
+    border-radius: 8px 0px 0px 8px;
+    font-size: 20px;
+}
+#search_btn {
+    padding: 15px 25px;
+    font-size: 20px;
+    font-weight: 700;
+    margin: 0;
+    border-radius: 0px 8px 8px 0px;
+}
+
+#search_div {
+    margin-top: -20px;
+    margin-bottom: 30px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+
+
+/* book section */
+
+#book_section {
+    margin-top: 100px;
+    margin-bottom: 50px;
+}
+
+#book_section img{
+    height: 250px;
+}
+
+
+
+/* purchase page */
+
+#roll_search{
+    width: 400px;
+}
+.book-hire{
+    font-size: 25px;
+}
+
+#total_hireing_book {
+    margin-top: 20px;
+    margin-bottom: 130px;
+}
+#total_hireing_book img{
+    height: 250px;
+}
